@@ -1,14 +1,11 @@
 #ifndef GET_NEXT_LINE_H
 # define GET_NEXT_LINE_H
 
-# include <fcntl.h>
-# include <stddef.h>
 # include <unistd.h>
 # include <stdlib.h>
-# include <stdio.h>
 
 # ifndef BUFFER_SIZE
-#  define BUFFER_SIZE BUFSIZ
+#  define BUFFER_SIZE 50
 # endif
 
 # if BUFFER_SIZE > 9223372036854775806
@@ -23,7 +20,7 @@ char	*ft_parse_line(char **keep, char **tmp);
 char	*get_before_newline(const char *s);
 char	*get_after_newline(const char *s);
 
-/* ---------- UTILS ---------- */
+/* ---------- tools ---------- */
 int		contains_newline(const char *s);
 char	*ft_strdup(const char *s1);
 char	*join_strs(const char *s1, const char *s2);
