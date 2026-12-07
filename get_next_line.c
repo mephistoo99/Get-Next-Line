@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_get_next_line.c                                 :+:      :+:    :+:   */
+/*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mchaarou <mchaarou@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mchaarou <mchaarou@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:25:05 by mchaarou          #+#    #+#             */
-/*   Updated: 2026/11/24 23:44:56 by mchaarou         ###   ########.fr       */
+/*   Updated: 2026/12/07 02:27:41 by mchaarou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -107,7 +107,7 @@ char	*ft_parse_line(char **keep, char **tmp)
 
 char	*get_next_line(int fd)
 {
-	static char	*keep = NULL;
+	static char	*keep;
 	char		*tmp;
 	char		*line;
 

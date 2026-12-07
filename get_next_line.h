@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   get_next_line.h                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mchaarou <mchaarou@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/06 04:38:32 by mchaarou          #+#    #+#             */
+/*   Updated: 2026/12/07 02:25:57 by mchaarou         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #ifndef GET_NEXT_LINE_H
 # define GET_NEXT_LINE_H
 
@@ -13,14 +25,12 @@
 #  define BUFFER_SIZE 0
 # endif
 
-/* ---------- GNL ------------ */
 char	*get_next_line(int fd);
 void	ft_read_line(int fd, char **keep, char **tmp);
 char	*ft_parse_line(char **keep, char **tmp);
 char	*get_before_newline(const char *s);
 char	*get_after_newline(const char *s);
 
-/* ---------- tools ---------- */
 int		contains_newline(const char *s);
 char	*ft_strdup(const char *s1);
 char	*join_strs(const char *s1, const char *s2);
